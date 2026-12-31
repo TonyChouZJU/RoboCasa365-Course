@@ -1,0 +1,2922 @@
+[
+  {
+    "name": "AdjustToasterOvenTemperature",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_toaster_oven.py"
+  },
+  {
+    "name": "AdjustWaterTemperature",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_sink.py"
+  },
+  {
+    "name": "CheesyBread",
+    "kind": "atomic",
+    "steps": 750,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "CloseBlenderLid",
+    "kind": "atomic",
+    "steps": 900,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_blender.py"
+  },
+  {
+    "name": "CloseCabinet",
+    "kind": "atomic",
+    "steps": 750,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_doors.py"
+  },
+  {
+    "name": "CloseDishwasher",
+    "kind": "atomic",
+    "steps": 300,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_doors.py"
+  },
+  {
+    "name": "CloseDrawer",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_drawer.py"
+  },
+  {
+    "name": "CloseElectricKettleLid",
+    "kind": "atomic",
+    "steps": 300,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_electric_kettle.py"
+  },
+  {
+    "name": "CloseFridge",
+    "kind": "atomic",
+    "steps": 900,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_doors.py"
+  },
+  {
+    "name": "CloseFridgeDrawer",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_drawer.py"
+  },
+  {
+    "name": "CloseMicrowave",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_doors.py"
+  },
+  {
+    "name": "CloseOven",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_doors.py"
+  },
+  {
+    "name": "CloseStandMixerHead",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_stand_mixer.py"
+  },
+  {
+    "name": "CloseToasterOvenDoor",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_doors.py"
+  },
+  {
+    "name": "CoffeeServeMug",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_coffee.py"
+  },
+  {
+    "name": "CoffeeSetupMug",
+    "kind": "atomic",
+    "steps": 600,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_coffee.py"
+  },
+  {
+    "name": "LowerHeat",
+    "kind": "atomic",
+    "steps": 750,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_stove.py"
+  },
+  {
+    "name": "MakeIcedCoffee",
+    "kind": "atomic",
+    "steps": 750,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "NavigateKitchen",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_navigate.py"
+  },
+  {
+    "name": "OpenBlenderLid",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_blender.py"
+  },
+  {
+    "name": "OpenCabinet",
+    "kind": "atomic",
+    "steps": 1050,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_doors.py"
+  },
+  {
+    "name": "OpenDishwasher",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_doors.py"
+  },
+  {
+    "name": "OpenDrawer",
+    "kind": "atomic",
+    "steps": 750,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_drawer.py"
+  },
+  {
+    "name": "OpenElectricKettleLid",
+    "kind": "atomic",
+    "steps": 300,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_electric_kettle.py"
+  },
+  {
+    "name": "OpenFridge",
+    "kind": "atomic",
+    "steps": 900,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_doors.py"
+  },
+  {
+    "name": "OpenFridgeDrawer",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_drawer.py"
+  },
+  {
+    "name": "OpenMicrowave",
+    "kind": "atomic",
+    "steps": 600,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_doors.py"
+  },
+  {
+    "name": "OpenOven",
+    "kind": "atomic",
+    "steps": 300,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_doors.py"
+  },
+  {
+    "name": "OpenStandMixerHead",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_stand_mixer.py"
+  },
+  {
+    "name": "OpenToasterOvenDoor",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_doors.py"
+  },
+  {
+    "name": "PackDessert",
+    "kind": "atomic",
+    "steps": 600,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceCabinetToCounter",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceCounterToBlender",
+    "kind": "atomic",
+    "steps": 750,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceCounterToCabinet",
+    "kind": "atomic",
+    "steps": 750,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceCounterToDrawer",
+    "kind": "atomic",
+    "steps": 750,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceCounterToMicrowave",
+    "kind": "atomic",
+    "steps": 1050,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceCounterToOven",
+    "kind": "atomic",
+    "steps": 600,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceCounterToSink",
+    "kind": "atomic",
+    "steps": 600,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceCounterToStandMixer",
+    "kind": "atomic",
+    "steps": 600,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceCounterToStove",
+    "kind": "atomic",
+    "steps": 600,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceCounterToToasterOven",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceDrawerToCounter",
+    "kind": "atomic",
+    "steps": 750,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceFridgeDrawerToShelf",
+    "kind": "atomic",
+    "steps": 600,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceFridgeShelfToDrawer",
+    "kind": "atomic",
+    "steps": 600,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceMicrowaveToCounter",
+    "kind": "atomic",
+    "steps": 750,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceSinkToCounter",
+    "kind": "atomic",
+    "steps": 900,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceStoveToCounter",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceToasterOvenToCounter",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PickPlaceToasterToCounter",
+    "kind": "atomic",
+    "steps": 600,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_pick_place.py"
+  },
+  {
+    "name": "PreheatOven",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_oven.py"
+  },
+  {
+    "name": "SlideDishwasherRack",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_drawer.py"
+  },
+  {
+    "name": "SlideOvenRack",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_oven.py"
+  },
+  {
+    "name": "SlideToasterOvenRack",
+    "kind": "atomic",
+    "steps": 300,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_toaster_oven.py"
+  },
+  {
+    "name": "StartCoffeeMachine",
+    "kind": "atomic",
+    "steps": 300,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_coffee.py"
+  },
+  {
+    "name": "TurnOffMicrowave",
+    "kind": "atomic",
+    "steps": 300,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_microwave.py"
+  },
+  {
+    "name": "TurnOffSinkFaucet",
+    "kind": "atomic",
+    "steps": 300,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_sink.py"
+  },
+  {
+    "name": "TurnOffStove",
+    "kind": "atomic",
+    "steps": 750,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_stove.py"
+  },
+  {
+    "name": "TurnOnBlender",
+    "kind": "atomic",
+    "steps": 300,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_blender.py"
+  },
+  {
+    "name": "TurnOnElectricKettle",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_electric_kettle.py"
+  },
+  {
+    "name": "TurnOnMicrowave",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_microwave.py"
+  },
+  {
+    "name": "TurnOnSinkFaucet",
+    "kind": "atomic",
+    "steps": 600,
+    "pretrain": true,
+    "target": "atomic_seen",
+    "path": "atomic/kitchen_sink.py"
+  },
+  {
+    "name": "TurnOnStove",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_stove.py"
+  },
+  {
+    "name": "TurnOnToaster",
+    "kind": "atomic",
+    "steps": 300,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_toaster.py"
+  },
+  {
+    "name": "TurnOnToasterOven",
+    "kind": "atomic",
+    "steps": 450,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_toaster_oven.py"
+  },
+  {
+    "name": "TurnSinkSpout",
+    "kind": "atomic",
+    "steps": 300,
+    "pretrain": true,
+    "target": "",
+    "path": "atomic/kitchen_sink.py"
+  },
+  {
+    "name": "AddIceCubes",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_smoothies/add_ice_cubes.py"
+  },
+  {
+    "name": "AddLemonToFish",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/garnishing_dishes/add_lemon_to_fish.py"
+  },
+  {
+    "name": "AddMarshmallow",
+    "kind": "composite",
+    "steps": 1200,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/preparing_hot_chocolate/add_marshmallow.py"
+  },
+  {
+    "name": "AddSugarCubes",
+    "kind": "composite",
+    "steps": 900,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/garnishing_dishes/add_sugar_cubes.py"
+  },
+  {
+    "name": "AddSweetener",
+    "kind": "composite",
+    "steps": 1200,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_smoothies/add_sweetener.py"
+  },
+  {
+    "name": "AddToSoupPot",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/slow_cooking/add_to_soup_pot.py"
+  },
+  {
+    "name": "AdjustHeat",
+    "kind": "composite",
+    "steps": 2250,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/sauteing_vegetables/adjust_heat.py"
+  },
+  {
+    "name": "AfterwashSorting",
+    "kind": "composite",
+    "steps": 3000,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_fruits_and_vegetables/afterwash_sorting.py"
+  },
+  {
+    "name": "AirDryFruit",
+    "kind": "composite",
+    "steps": 2850,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_fruits_and_vegetables/airdry_fruit.py"
+  },
+  {
+    "name": "AlcoholServingPrep",
+    "kind": "composite",
+    "steps": 4650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/serving_food/alcohol_serving_prep.py"
+  },
+  {
+    "name": "AlignSilverware",
+    "kind": "composite",
+    "steps": 2550,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/setting_the_table/align_silverware.py"
+  },
+  {
+    "name": "ArrangeBreadBasket",
+    "kind": "composite",
+    "steps": 4350,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/setting_the_table/arrange_bread_basket.py"
+  },
+  {
+    "name": "ArrangeBreadBowl",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/setting_the_table/arrange_bread_bowl.py"
+  },
+  {
+    "name": "ArrangeBuffetDessert",
+    "kind": "composite",
+    "steps": 4050,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/arranging_buffet/arrange_buffet_dessert.py"
+  },
+  {
+    "name": "ArrangeCuttingFruits",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/chopping_food/arrange_cutting_fruits.py"
+  },
+  {
+    "name": "ArrangeDrinkware",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/setting_the_table/arrange_drinkware.py"
+  },
+  {
+    "name": "ArrangeSinkSanitization",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/sanitizing_surface/arrange_sink_sanitization.py"
+  },
+  {
+    "name": "ArrangeTea",
+    "kind": "composite",
+    "steps": 2250,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/brewing/arrange_tea.py"
+  },
+  {
+    "name": "ArrangeTeaAccompaniments",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_tea/arrange_tea_accompaniments.py"
+  },
+  {
+    "name": "ArrangeUtensilsByType",
+    "kind": "composite",
+    "steps": 5100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/organizing_utensils/arrange_utensils_by_type.py"
+  },
+  {
+    "name": "ArrangeVegetables",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/chopping_food/arrange_vegetables.py"
+  },
+  {
+    "name": "AssembleCookingArray",
+    "kind": "composite",
+    "steps": 3300,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/frying/assemble_cooking_array.py"
+  },
+  {
+    "name": "BalancedMealPrep",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/plating_food/balanced_meal_prep.py"
+  },
+  {
+    "name": "BeginSlowCooking",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/slow_cooking/begin_slow_cooking.py"
+  },
+  {
+    "name": "BeverageOrganization",
+    "kind": "composite",
+    "steps": 4500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/setting_the_table/beverage_organization.py"
+  },
+  {
+    "name": "BeverageSorting",
+    "kind": "composite",
+    "steps": 5250,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/restocking_supplies/beverage_sorting.py"
+  },
+  {
+    "name": "BlendIngredients",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_smoothies/blend_ingredients.py"
+  },
+  {
+    "name": "BlendMarinade",
+    "kind": "composite",
+    "steps": 3000,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/preparing_marinade/blend_marinade.py"
+  },
+  {
+    "name": "BlendSalsaMix",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/mixing_ingredients/blend_salsa_mix.py"
+  },
+  {
+    "name": "BlendVegetableSauce",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/mixing_ingredients/blend_vegetable_sauce.py"
+  },
+  {
+    "name": "BoilCorn",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/boiling/boil_corn.py"
+  },
+  {
+    "name": "BoilEggs",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/boiling/boil_eggs.py"
+  },
+  {
+    "name": "BoilPot",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/boiling/boil_pot.py"
+  },
+  {
+    "name": "BowlAndCup",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/clearing_table/bowl_and_cup.py"
+  },
+  {
+    "name": "BreadAndCheese",
+    "kind": "composite",
+    "steps": 900,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/snack_preparation/bread_and_cheese.py"
+  },
+  {
+    "name": "BreadSelection",
+    "kind": "composite",
+    "steps": 1950,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/making_toast/bread_selection.py"
+  },
+  {
+    "name": "BreadSetupSlicing",
+    "kind": "composite",
+    "steps": 1200,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/chopping_food/bread_setup_slicing.py"
+  },
+  {
+    "name": "BuildAppetizerPlate",
+    "kind": "composite",
+    "steps": 4050,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/filling_serving_dishes/build_appetizer_plate.py"
+  },
+  {
+    "name": "ButterOnPan",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/sauteing_vegetables/butter_on_pan.py"
+  },
+  {
+    "name": "CandleCleanup",
+    "kind": "composite",
+    "steps": 4500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/clearing_table/candle_cleanup.py"
+  },
+  {
+    "name": "CategorizeCondiments",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/arranging_condiments/categorize_condiments.py"
+  },
+  {
+    "name": "CerealAndBowl",
+    "kind": "composite",
+    "steps": 4350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/snack_preparation/cereal_and_bowl.py"
+  },
+  {
+    "name": "CheeseMixing",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/mixing_ingredients/cheese_mixing.py"
+  },
+  {
+    "name": "ChooseMeasuringCup",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/measuring_ingredients/choose_measuring_cup.py"
+  },
+  {
+    "name": "ChooseRipeFruit",
+    "kind": "composite",
+    "steps": 900,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_juice/choose_ripe_fruit.py"
+  },
+  {
+    "name": "CleanBlenderJug",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/cleaning_appliances/clean_blender_jug.py"
+  },
+  {
+    "name": "CleanBoard",
+    "kind": "composite",
+    "steps": 4800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/slicing_meat/clean_board.py"
+  },
+  {
+    "name": "CleanMicrowave",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/sanitizing_surface/clean_microwave.py"
+  },
+  {
+    "name": "ClearClutter",
+    "kind": "composite",
+    "steps": 3300,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_fruits_and_vegetables/clear_clutter.py"
+  },
+  {
+    "name": "ClearCuttingBoard",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/chopping_food/clear_cutting_board.py"
+  },
+  {
+    "name": "ClearFoodWaste",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/cleaning_sink/clear_food_waste.py"
+  },
+  {
+    "name": "ClearFreezer",
+    "kind": "composite",
+    "steps": 3600,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/managing_freezer_space/clear_freezer.py"
+  },
+  {
+    "name": "ClearReceptaclesForCleaning",
+    "kind": "composite",
+    "steps": 3900,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/clearing_table/clear_receptacles_for_cleaning.py"
+  },
+  {
+    "name": "ClearSink",
+    "kind": "composite",
+    "steps": 4950,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/clear_sink.py"
+  },
+  {
+    "name": "ClearSinkArea",
+    "kind": "composite",
+    "steps": 3300,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/cleaning_sink/clear_sink_area.py"
+  },
+  {
+    "name": "ClearSinkSpace",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_fruits_and_vegetables/clear_sink_space.py"
+  },
+  {
+    "name": "ClusterItemsForClearing",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/clearing_table/cluster_items_for_clearing.py"
+  },
+  {
+    "name": "ClusterUtensilsInDrawer",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/organizing_utensils/cluster_utensils_in_drawer.py"
+  },
+  {
+    "name": "CollectWashingSupplies",
+    "kind": "composite",
+    "steps": 2700,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/collect_washing_supplies.py"
+  },
+  {
+    "name": "ColorfulSalsa",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/mixing_and_blending/colorful_salsa.py"
+  },
+  {
+    "name": "CondimentCollection",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/clearing_table/condiment_collection.py"
+  },
+  {
+    "name": "CookieDoughPrep",
+    "kind": "composite",
+    "steps": 2850,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/baking/cookie_dough_prep.py"
+  },
+  {
+    "name": "CoolBakedCake",
+    "kind": "composite",
+    "steps": 3600,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/baking/cool_baked_cake.py"
+  },
+  {
+    "name": "CoolBakedCookies",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/baking/cool_baked_cookies.py"
+  },
+  {
+    "name": "CoolKettle",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/boiling/cool_kettle.py"
+  },
+  {
+    "name": "CountertopCleanup",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/sanitizing_surface/countertop_cleanup.py"
+  },
+  {
+    "name": "CreateChildFriendlyFridge",
+    "kind": "composite",
+    "steps": 3300,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/loading_fridge/create_child_friendly_fridge.py"
+  },
+  {
+    "name": "CupcakeCleanup",
+    "kind": "composite",
+    "steps": 1050,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/baking/cupcake_cleanup.py"
+  },
+  {
+    "name": "CutBuffetPizza",
+    "kind": "composite",
+    "steps": 1950,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/arranging_buffet/cut_buffet_pizza.py"
+  },
+  {
+    "name": "CuttingToolSelection",
+    "kind": "composite",
+    "steps": 1200,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/chopping_vegetables/cutting_tool_selection.py"
+  },
+  {
+    "name": "DateNight",
+    "kind": "composite",
+    "steps": 4800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/setting_the_table/date_night.py"
+  },
+  {
+    "name": "DefrostByCategory",
+    "kind": "composite",
+    "steps": 3300,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/defrosting_food/defrost_by_category.py"
+  },
+  {
+    "name": "DeliverBrewedCoffee",
+    "kind": "composite",
+    "steps": 1050,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/brewing/deliver_brewed_coffee.py"
+  },
+  {
+    "name": "DeliverStraw",
+    "kind": "composite",
+    "steps": 2550,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/serving_beverages/deliver_straw.py"
+  },
+  {
+    "name": "DessertAssembly",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/clearing_table/dessert_assembly.py"
+  },
+  {
+    "name": "DessertUpgrade",
+    "kind": "composite",
+    "steps": 1200,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/serving_food/dessert_upgrade.py"
+  },
+  {
+    "name": "DisplayMeatVariety",
+    "kind": "composite",
+    "steps": 4350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/filling_serving_dishes/display_meat_variety.py"
+  },
+  {
+    "name": "DistributeChicken",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/portioning_meals/distribute_chicken.py"
+  },
+  {
+    "name": "DistributeSteakOnPans",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/frying/distribute_steak_on_pans.py"
+  },
+  {
+    "name": "DivideBasins",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/divide_basins.py"
+  },
+  {
+    "name": "DivideBuffetTrays",
+    "kind": "composite",
+    "steps": 7200,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/arranging_buffet/divide_buffet_trays.py"
+  },
+  {
+    "name": "DrainVeggies",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_fruits_and_vegetables/drain_veggies.py"
+  },
+  {
+    "name": "DrawerUtensilSort",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/tidying_cabinets_and_drawers/drawer_utensil_sort.py"
+  },
+  {
+    "name": "DrinkwareConsolidation",
+    "kind": "composite",
+    "steps": 3600,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/clearing_table/drinkware_consolidation.py"
+  },
+  {
+    "name": "DryDishes",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/dry_dishes.py"
+  },
+  {
+    "name": "DryDrinkware",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/dry_drinkware.py"
+  },
+  {
+    "name": "DumpLeftovers",
+    "kind": "composite",
+    "steps": 900,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/dump_leftovers.py"
+  },
+  {
+    "name": "EmptyDishRack",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/organizing_dishes_and_containers/empty_dish_rack.py"
+  },
+  {
+    "name": "FillBlenderJug",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_juice/fill_blender_jug.py"
+  },
+  {
+    "name": "FillKettle",
+    "kind": "composite",
+    "steps": 3300,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/boiling/fill_kettle.py"
+  },
+  {
+    "name": "FilterMicrowavableItem",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/microwaving_food/filter_microwavable_item.py"
+  },
+  {
+    "name": "FoodCleanup",
+    "kind": "composite",
+    "steps": 1200,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/clearing_table/food_cleanup.py"
+  },
+  {
+    "name": "FreezeBottledWaters",
+    "kind": "composite",
+    "steps": 3900,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/managing_freezer_space/freeze_bottled_waters.py"
+  },
+  {
+    "name": "FreezeCookedFood",
+    "kind": "composite",
+    "steps": 1950,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/storing_leftovers/freeze_cooked_food.py"
+  },
+  {
+    "name": "FreezeIceTray",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/managing_freezer_space/freeze_ice_tray.py"
+  },
+  {
+    "name": "FreshProduceOrganization",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/restocking_supplies/fresh_produce_organization.py"
+  },
+  {
+    "name": "FryingPanAdjustment",
+    "kind": "composite",
+    "steps": 1200,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/frying/frying_pan_adjustment.py"
+  },
+  {
+    "name": "GarnishCake",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/garnishing_dishes/garnish_cake.py"
+  },
+  {
+    "name": "GarnishCupcake",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/garnishing_dishes/garnish_cupcake.py"
+  },
+  {
+    "name": "GarnishPancake",
+    "kind": "composite",
+    "steps": 2700,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/garnishing_dishes/garnish_pancake.py"
+  },
+  {
+    "name": "GatherCuttingTools",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/chopping_vegetables/gather_cutting_tools.py"
+  },
+  {
+    "name": "GatherMarinadeIngredients",
+    "kind": "composite",
+    "steps": 3300,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/preparing_marinade/gather_marinade_ingredients.py"
+  },
+  {
+    "name": "GatherProduceWashing",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/washing_fruits_and_vegetables/gather_produce_washing.py"
+  },
+  {
+    "name": "GatherTableware",
+    "kind": "composite",
+    "steps": 2250,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/arranging_cabinets/gather_tableware.py"
+  },
+  {
+    "name": "GatherVegetables",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/preparing_sandwiches/gather_vegetables.py"
+  },
+  {
+    "name": "GetToastedBread",
+    "kind": "composite",
+    "steps": 3000,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/toasting_bread/get_toasted_bread.py"
+  },
+  {
+    "name": "HeatKebabSandwich",
+    "kind": "composite",
+    "steps": 2700,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/preparing_sandwiches/heat_kebab_sandwich.py"
+  },
+  {
+    "name": "HeatMug",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/reheating_food/heat_mug.py"
+  },
+  {
+    "name": "HeatMultipleWater",
+    "kind": "composite",
+    "steps": 4200,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/boiling/heat_multiple_water.py"
+  },
+  {
+    "name": "HotDogSetup",
+    "kind": "composite",
+    "steps": 4200,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/preparing_sandwiches/hot_dog_setup.py"
+  },
+  {
+    "name": "JuiceFruitReamer",
+    "kind": "composite",
+    "steps": 600,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_juice/juice_fruit_reamer.py"
+  },
+  {
+    "name": "KettleBoiling",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/brewing/kettle_boiling.py"
+  },
+  {
+    "name": "LemonSeasoningFish",
+    "kind": "composite",
+    "steps": 2250,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/seasoning_food/lemon_seasoning_fish.py"
+  },
+  {
+    "name": "LineUpCondiments",
+    "kind": "composite",
+    "steps": 3000,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/arranging_condiments/line_up_condiments.py"
+  },
+  {
+    "name": "LoadCondimentsInFridge",
+    "kind": "composite",
+    "steps": 3000,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/loading_fridge/load_condiments_in_fridge.py"
+  },
+  {
+    "name": "LoadDishwasher",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/loading_dishwasher/load_dishwasher.py"
+  },
+  {
+    "name": "LoadFridgeByType",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/loading_fridge/load_fridge_by_type.py"
+  },
+  {
+    "name": "LoadFridgeFifo",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/loading_fridge/load_fridge_fifo.py"
+  },
+  {
+    "name": "LoadPreparedFood",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/loading_fridge/load_prepared_food.py"
+  },
+  {
+    "name": "MakeBananaMilkshake",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/mixing_and_blending/make_banana_milkshake.py"
+  },
+  {
+    "name": "MakeCheesecakeFilling",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/mixing_ingredients/make_cheesecake_filling.py"
+  },
+  {
+    "name": "MakeChocolateMilk",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/mixing_ingredients/make_chocolate_milk.py"
+  },
+  {
+    "name": "MakeFruitBowl",
+    "kind": "composite",
+    "steps": 3450,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/snack_preparation/make_fruit_bowl.py"
+  },
+  {
+    "name": "MakeIceLemonade",
+    "kind": "composite",
+    "steps": 3000,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/adding_ice_to_beverages/make_ice_lemonade.py"
+  },
+  {
+    "name": "MakeLoadedPotato",
+    "kind": "composite",
+    "steps": 3000,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/reheating_food/make_loaded_potato.py"
+  },
+  {
+    "name": "MatchCupAndDrink",
+    "kind": "composite",
+    "steps": 3750,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/serving_beverages/match_cup_and_drink.py"
+  },
+  {
+    "name": "MaximizeFreezerSpace",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/managing_freezer_space/maximize_freezer_space.py"
+  },
+  {
+    "name": "MealPrepStaging",
+    "kind": "composite",
+    "steps": 3000,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/frying/meal_prep_staging.py"
+  },
+  {
+    "name": "MeatSkewerAssembly",
+    "kind": "composite",
+    "steps": 1200,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/filling_serving_dishes/meat_skewer_assembly.py"
+  },
+  {
+    "name": "MeatTransfer",
+    "kind": "composite",
+    "steps": 3450,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/chopping_food/meat_transfer.py"
+  },
+  {
+    "name": "MicrowaveCorrectMeal",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/microwaving_food/microwave_correct_meal.py"
+  },
+  {
+    "name": "MicrowaveDefrostMeat",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/microwaving_food/microwave_defrost_meat.py"
+  },
+  {
+    "name": "MicrowaveThawing",
+    "kind": "composite",
+    "steps": 4650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/defrosting_food/microwave_thawing.py"
+  },
+  {
+    "name": "MicrowaveThawingFridge",
+    "kind": "composite",
+    "steps": 2700,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/defrosting_food/microwave_thawing_fridge.py"
+  },
+  {
+    "name": "MixCakeFrosting",
+    "kind": "composite",
+    "steps": 2550,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/baking/mix_cake_frosting.py"
+  },
+  {
+    "name": "MixedFruitPlatter",
+    "kind": "composite",
+    "steps": 2550,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/filling_serving_dishes/mixed_fruit_platter.py"
+  },
+  {
+    "name": "MoveFreezerToFridge",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/loading_fridge/move_freezer_to_fridge.py"
+  },
+  {
+    "name": "MoveFridgeToFreezer",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/managing_freezer_space/move_fridge_to_freezer.py"
+  },
+  {
+    "name": "MoveToCounter",
+    "kind": "composite",
+    "steps": 1200,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/defrosting_food/move_to_counter.py"
+  },
+  {
+    "name": "MoveToFreezerDrawer",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/managing_freezer_space/move_to_freezer_drawer.py"
+  },
+  {
+    "name": "MultistepSteaming",
+    "kind": "composite",
+    "steps": 3450,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/steaming_food/multistep_steaming.py"
+  },
+  {
+    "name": "OrganizeBakingIngredients",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/baking/organize_baking_ingredients.py"
+  },
+  {
+    "name": "OrganizeCleaningSupplies",
+    "kind": "composite",
+    "steps": 4050,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/tidying_cabinets_and_drawers/organize_cleaning_supplies.py"
+  },
+  {
+    "name": "OrganizeCoffeeCondiments",
+    "kind": "composite",
+    "steps": 1950,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/brewing/organize_coffee_condiments.py"
+  },
+  {
+    "name": "OrganizeCondiments",
+    "kind": "composite",
+    "steps": 2250,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/arranging_condiments/organize_condiments.py"
+  },
+  {
+    "name": "OrganizeMeasuringCups",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/measuring_ingredients/organize_measuring_cups.py"
+  },
+  {
+    "name": "OrganizeMetallicUtensils",
+    "kind": "composite",
+    "steps": 3150,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/organizing_utensils/organize_metalic_utensils.py"
+  },
+  {
+    "name": "OrganizeMugsByHandle",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/organizing_dishes_and_containers/organize_mugs_by_handle.py"
+  },
+  {
+    "name": "OrganizeVegetables",
+    "kind": "composite",
+    "steps": 900,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/chopping_food/organize_vegetables.py"
+  },
+  {
+    "name": "OvenBroilFish",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/broiling_fish/oven_broil_fish.py"
+  },
+  {
+    "name": "PJSandwichPrep",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/toasting_bread/pj_sandwich_prep.py"
+  },
+  {
+    "name": "PackFoodByTemp",
+    "kind": "composite",
+    "steps": 4950,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/packing_lunches/pack_food_by_temp.py"
+  },
+  {
+    "name": "PackFruitContainer",
+    "kind": "composite",
+    "steps": 1950,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/packing_lunches/pack_fruit_container.py"
+  },
+  {
+    "name": "PackIdenticalLunches",
+    "kind": "composite",
+    "steps": 3900,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/packing_lunches/pack_identical_lunches.py"
+  },
+  {
+    "name": "PackSnack",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/packing_lunches/pack_snack.py"
+  },
+  {
+    "name": "PanTransfer",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/serving_food/pan_transfer.py"
+  },
+  {
+    "name": "PastryDisplay",
+    "kind": "composite",
+    "steps": 1050,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/baking/pastry_display.py"
+  },
+  {
+    "name": "PlaceBeveragesTogether",
+    "kind": "composite",
+    "steps": 3900,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/arranging_buffet/place_beverages_together.py"
+  },
+  {
+    "name": "PlaceBreakfastItemsAway",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/tidying_cabinets_and_drawers/place_breakfast_items_away.py"
+  },
+  {
+    "name": "PlaceDishesBySink",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/place_dishes_by_sink.py"
+  },
+  {
+    "name": "PlaceEqualIceCubes",
+    "kind": "composite",
+    "steps": 2850,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/adding_ice_to_beverages/place_equal_ice_cubes.py"
+  },
+  {
+    "name": "PlaceFoodInBowls",
+    "kind": "composite",
+    "steps": 2550,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/serving_food/place_food_in_bowls.py"
+  },
+  {
+    "name": "PlaceIceInCup",
+    "kind": "composite",
+    "steps": 1200,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/adding_ice_to_beverages/place_ice_in_cup.py"
+  },
+  {
+    "name": "PlaceLidToBoil",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/boiling/place_lid_to_boil.py"
+  },
+  {
+    "name": "PlaceMeatInMarinade",
+    "kind": "composite",
+    "steps": 3300,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/preparing_marinade/place_meat_in_marinade.py"
+  },
+  {
+    "name": "PlaceMicrowaveSafeItem",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/microwaving_food/place_microwave_safe_item.py"
+  },
+  {
+    "name": "PlaceOnDishRack",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/washing_dishes/place_on_dish_rack.py"
+  },
+  {
+    "name": "PlaceStraw",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_smoothies/place_straw.py"
+  },
+  {
+    "name": "PlaceVegetablesEvenly",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/sauteing_vegetables/place_vegetables_evenly.py"
+  },
+  {
+    "name": "PlaceVeggiesInDrawer",
+    "kind": "composite",
+    "steps": 1950,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/loading_fridge/place_veggies_in_drawer.py"
+  },
+  {
+    "name": "PlateSteakMeal",
+    "kind": "composite",
+    "steps": 1050,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/plating_food/plate_steak_meal.py"
+  },
+  {
+    "name": "PlateStoreDinner",
+    "kind": "composite",
+    "steps": 3900,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/plating_food/plate_store_dinner.py"
+  },
+  {
+    "name": "PortionFruitBowl",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/portioning_meals/portion_fruit_bowl.py"
+  },
+  {
+    "name": "PortionHotDogs",
+    "kind": "composite",
+    "steps": 2250,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/portioning_meals/portion_hot_dogs.py"
+  },
+  {
+    "name": "PortionInTupperware",
+    "kind": "composite",
+    "steps": 1950,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/portioning_meals/portion_in_tupperware.py"
+  },
+  {
+    "name": "PortionOnSize",
+    "kind": "composite",
+    "steps": 2700,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/portioning_meals/portion_on_size.py"
+  },
+  {
+    "name": "PortionYogurt",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/portioning_meals/portion_yogurt.py"
+  },
+  {
+    "name": "PreRinseStation",
+    "kind": "composite",
+    "steps": 2250,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/pre_rinse_station.py"
+  },
+  {
+    "name": "PreSoakPan",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/washing_dishes/pre_soak_pan.py"
+  },
+  {
+    "name": "PreheatPot",
+    "kind": "composite",
+    "steps": 2700,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/sauteing_vegetables/preheat_pot.py"
+  },
+  {
+    "name": "PrepForSanitizing",
+    "kind": "composite",
+    "steps": 3750,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/sanitizing_surface/prep_for_sanitizing.py"
+  },
+  {
+    "name": "PrepForTenderizing",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/meat_preparation/prep_for_tenderizing.py"
+  },
+  {
+    "name": "PrepFridgeForCleaning",
+    "kind": "composite",
+    "steps": 3600,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/cleaning_appliances/prep_fridge_for_cleaning.py"
+  },
+  {
+    "name": "PrepMarinatingMeat",
+    "kind": "composite",
+    "steps": 2850,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/meat_preparation/prep_marinating_meat.py"
+  },
+  {
+    "name": "PrepSinkForCleaning",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/cleaning_appliances/prep_sink_for_cleaning.py"
+  },
+  {
+    "name": "PrepareBroilingStation",
+    "kind": "composite",
+    "steps": 900,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/broiling_fish/prepare_broiling_station.py"
+  },
+  {
+    "name": "PrepareCheeseStation",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_salads/prepare_cheese_station.py"
+  },
+  {
+    "name": "PrepareCocktailStation",
+    "kind": "composite",
+    "steps": 5250,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/serving_beverages/prepare_cocktail_station.py"
+  },
+  {
+    "name": "PrepareCoffee",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/brewing/prepare_coffee.py"
+  },
+  {
+    "name": "PrepareDishwasher",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/loading_dishwasher/prepare_dishwasher.py"
+  },
+  {
+    "name": "PrepareDrinkStation",
+    "kind": "composite",
+    "steps": 5850,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/serving_beverages/prepare_drink_station.py"
+  },
+  {
+    "name": "PrepareSandwichStation",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/preparing_sandwiches/prepare_sandwich_station.py"
+  },
+  {
+    "name": "PrepareSausageCheese",
+    "kind": "composite",
+    "steps": 3600,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/preparing_sandwiches/prepare_sausage_cheese.py"
+  },
+  {
+    "name": "PrepareSmoothie",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_smoothies/prepare_smoothie.py"
+  },
+  {
+    "name": "PrepareSoupServing",
+    "kind": "composite",
+    "steps": 3450,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/serving_food/prepare_soup_serving.py"
+  },
+  {
+    "name": "PrepareStoringLeftovers",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/storing_leftovers/prepare_storing_leftovers.py"
+  },
+  {
+    "name": "PrepareToast",
+    "kind": "composite",
+    "steps": 3750,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_toast/prepare_toast.py"
+  },
+  {
+    "name": "PrepareVegetableRoasting",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/washing_fruits_and_vegetables/prepare_vegetable_roasting.py"
+  },
+  {
+    "name": "PrepareVeggieDip",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/mixing_ingredients/prepare_veggie_dip.py"
+  },
+  {
+    "name": "PrepareVeggiesForSteaming",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/steaming_vegetables/prepare_veggies_for_steaming.py"
+  },
+  {
+    "name": "PressChicken",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/frying/press_chicken.py"
+  },
+  {
+    "name": "PrewashFoodAssembly",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_fruits_and_vegetables/prewash_food_assembly.py"
+  },
+  {
+    "name": "PrewashFoodSorting",
+    "kind": "composite",
+    "steps": 3600,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_fruits_and_vegetables/prewash_food_sorting.py"
+  },
+  {
+    "name": "QuickThaw",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/defrosting_food/quick_thaw.py"
+  },
+  {
+    "name": "RearrangeFridgeItems",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/loading_fridge/rearrange_fridge_items.py"
+  },
+  {
+    "name": "RecycleBottlesBySize",
+    "kind": "composite",
+    "steps": 3750,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/organizing_recycling/recycle_bottles_by_size.py"
+  },
+  {
+    "name": "RecycleBottlesByType",
+    "kind": "composite",
+    "steps": 2850,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/organizing_recycling/recycle_bottles_by_type.py"
+  },
+  {
+    "name": "RecycleSodaCans",
+    "kind": "composite",
+    "steps": 6750,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/organizing_recycling/recycle_soda_cans.py"
+  },
+  {
+    "name": "RecycleStackedYogurt",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/organizing_recycling/recycle_stacked_yogurt.py"
+  },
+  {
+    "name": "RefillCondimentStation",
+    "kind": "composite",
+    "steps": 1950,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/restocking_supplies/refill_condiment_station.py"
+  },
+  {
+    "name": "ReheatMeal",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/microwaving_food/reheat_meal.py"
+  },
+  {
+    "name": "ReheatMeatOnStove",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/reheating_food/reheat_meat_on_stove.py"
+  },
+  {
+    "name": "RemoveBroiledFish",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/broiling_fish/remove_broiled_fish.py"
+  },
+  {
+    "name": "RemoveCuttingBoardItems",
+    "kind": "composite",
+    "steps": 750,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/sanitizing_cutting_board/remove_cutting_board_items.py"
+  },
+  {
+    "name": "RemoveSteamedVegetables",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/steaming_vegetables/remove_steamed_vegetables.py"
+  },
+  {
+    "name": "ReorganizeFrozenVegetables",
+    "kind": "composite",
+    "steps": 2700,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/managing_freezer_space/reorganize_frozen_vegetables.py"
+  },
+  {
+    "name": "ResetCabinetDoors",
+    "kind": "composite",
+    "steps": 3300,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/arranging_cabinets/reset_cabinet_doors.py"
+  },
+  {
+    "name": "RestockBowls",
+    "kind": "composite",
+    "steps": 3600,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/restocking_supplies/restock_bowls.py"
+  },
+  {
+    "name": "RestockCannedFood",
+    "kind": "composite",
+    "steps": 1050,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/restocking_supplies/restock_canned_food.py"
+  },
+  {
+    "name": "RestockPantry",
+    "kind": "composite",
+    "steps": 2550,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/restocking_supplies/restock_pantry.py"
+  },
+  {
+    "name": "RestockSinkSupplies",
+    "kind": "composite",
+    "steps": 2250,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/restocking_supplies/restock_sink_supplies.py"
+  },
+  {
+    "name": "RetrieveIceTray",
+    "kind": "composite",
+    "steps": 2550,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/adding_ice_to_beverages/retrieve_ice_tray.py"
+  },
+  {
+    "name": "RetrieveMeat",
+    "kind": "composite",
+    "steps": 1050,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/slicing_meat/retrieve_meat.py"
+  },
+  {
+    "name": "ReturnHeatedFood",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/microwaving_food/return_heated_food.py"
+  },
+  {
+    "name": "ReturnWashingSupplies",
+    "kind": "composite",
+    "steps": 5100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/return_washing_supplies.py"
+  },
+  {
+    "name": "RinseBowls",
+    "kind": "composite",
+    "steps": 2850,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/rinse_bowls.py"
+  },
+  {
+    "name": "RinseCuttingBoard",
+    "kind": "composite",
+    "steps": 2250,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/sanitizing_cutting_board/rinse_cutting_board.py"
+  },
+  {
+    "name": "RinseFragileItem",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/washing_dishes/rinse_fragile_item.py"
+  },
+  {
+    "name": "RinseSinkBasin",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/cleaning_sink/rinse_sink_basin.py"
+  },
+  {
+    "name": "RotatePan",
+    "kind": "composite",
+    "steps": 600,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/frying/rotate_pan.py"
+  },
+  {
+    "name": "SanitizePrepCuttingBoard",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/sanitizing_cutting_board/sanitize_prep_cutting_board.py"
+  },
+  {
+    "name": "SanitizeSink",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/sanitizing_surface/sanitize_sink.py"
+  },
+  {
+    "name": "ScalePortioning",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/portioning_meals/scale_portioning.py"
+  },
+  {
+    "name": "ScrubBowl",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/scrub_bowl.py"
+  },
+  {
+    "name": "ScrubCuttingBoard",
+    "kind": "composite",
+    "steps": 1200,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/sanitizing_cutting_board/scrub_cutting_board.py"
+  },
+  {
+    "name": "SearingMeat",
+    "kind": "composite",
+    "steps": 4350,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/frying/searing_meat.py"
+  },
+  {
+    "name": "SeasoningSpiceSetup",
+    "kind": "composite",
+    "steps": 4200,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/setting_the_table/seasoning_spice_setup.py"
+  },
+  {
+    "name": "SeasoningSteak",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/seasoning_food/seasoning_steak.py"
+  },
+  {
+    "name": "SeparateFreezerRack",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/managing_freezer_space/separate_freezer_rack.py"
+  },
+  {
+    "name": "SeparateRawIngredients",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/sorting_ingredients/separate_raw_ingredients.py"
+  },
+  {
+    "name": "ServeMealJuice",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/serving_beverages/serve_meal_juice.py"
+  },
+  {
+    "name": "ServeSteak",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/serving_food/serve_steak.py"
+  },
+  {
+    "name": "ServeTea",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_tea/serve_tea.py"
+  },
+  {
+    "name": "ServeWarmCroissant",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/toasting_bread/serve_warm_croissant.py"
+  },
+  {
+    "name": "SetBowlsForSoup",
+    "kind": "composite",
+    "steps": 5400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/setting_the_table/set_bowls_for_soup.py"
+  },
+  {
+    "name": "SetUpCuttingStation",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/slicing_meat/set_up_cutting_station.py"
+  },
+  {
+    "name": "SetUpSpiceStation",
+    "kind": "composite",
+    "steps": 4050,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/seasoning_food/setup_spice_station.py"
+  },
+  {
+    "name": "SetupBowls",
+    "kind": "composite",
+    "steps": 2700,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/setting_the_table/setup_bowls.py"
+  },
+  {
+    "name": "SetupButterPlate",
+    "kind": "composite",
+    "steps": 4050,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/setting_the_table/setup_butter_plate.py"
+  },
+  {
+    "name": "SetupFruitBowl",
+    "kind": "composite",
+    "steps": 3750,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/setting_the_table/setup_fruit_bowl.py"
+  },
+  {
+    "name": "SetupFrying",
+    "kind": "composite",
+    "steps": 3150,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/frying/setup_frying.py"
+  },
+  {
+    "name": "SetupSodaBowl",
+    "kind": "composite",
+    "steps": 3600,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/serving_beverages/setup_soda_bowl.py"
+  },
+  {
+    "name": "SetupWineGlasses",
+    "kind": "composite",
+    "steps": 3150,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/setting_the_table/setup_wine_glasses.py"
+  },
+  {
+    "name": "ShakePan",
+    "kind": "composite",
+    "steps": 600,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/sauteing_vegetables/shake_pan.py"
+  },
+  {
+    "name": "SimmeringSauce",
+    "kind": "composite",
+    "steps": 3450,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/reheating_food/simmering_sauce.py"
+  },
+  {
+    "name": "SizeSorting",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/setting_the_table/size_sorting.py"
+  },
+  {
+    "name": "SnackSorting",
+    "kind": "composite",
+    "steps": 1950,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/tidying_cabinets_and_drawers/snack_sorting.py"
+  },
+  {
+    "name": "SoakSponge",
+    "kind": "composite",
+    "steps": 2550,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/soak_sponge.py"
+  },
+  {
+    "name": "SortBreakfastIngredients",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/sorting_ingredients/sort_breakfast_ingredients.py"
+  },
+  {
+    "name": "SortingCleanup",
+    "kind": "composite",
+    "steps": 3000,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/sorting_cleanup.py"
+  },
+  {
+    "name": "SpicyMarinade",
+    "kind": "composite",
+    "steps": 5400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/mixing_and_blending/spicy_marinade.py"
+  },
+  {
+    "name": "StackBowlsCabinet",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/organizing_dishes_and_containers/stack_bowls_cabinet.py"
+  },
+  {
+    "name": "StackBowlsInSink",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/stack_bowls.py"
+  },
+  {
+    "name": "StackCans",
+    "kind": "composite",
+    "steps": 1800,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/arranging_cabinets/stack_cans.py"
+  },
+  {
+    "name": "StartElectricKettle",
+    "kind": "composite",
+    "steps": 1050,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/boiling/start_electric_kettle.py"
+  },
+  {
+    "name": "SteamFish",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/steaming_food/steam_fish.py"
+  },
+  {
+    "name": "SteamInMicrowave",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/steaming_food/steam_in_microwave.py"
+  },
+  {
+    "name": "SteamVeggiesWithWater",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/steaming_vegetables/steam_veggies_with_water.py"
+  },
+  {
+    "name": "StirVegetables",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/sauteing_vegetables/stir_vegetables.py"
+  },
+  {
+    "name": "StockingBreakfastFoods",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/restocking_supplies/stocking_breakfast_foods.py"
+  },
+  {
+    "name": "StopSlowCooking",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/slow_cooking/stop_slow_cooking.py"
+  },
+  {
+    "name": "StoreDumplings",
+    "kind": "composite",
+    "steps": 3750,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/storing_leftovers/store_dumplings.py"
+  },
+  {
+    "name": "StoreLeftoversByType",
+    "kind": "composite",
+    "steps": 2550,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/storing_leftovers/store_leftovers_by_type.py"
+  },
+  {
+    "name": "StoreLeftoversInBowl",
+    "kind": "composite",
+    "steps": 2550,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/storing_leftovers/store_leftovers_in_bowl.py"
+  },
+  {
+    "name": "StrainerSetup",
+    "kind": "composite",
+    "steps": 2250,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_tea/strainer_setup.py"
+  },
+  {
+    "name": "SweetSavoryToastSetup",
+    "kind": "composite",
+    "steps": 4050,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/making_toast/sweet_savory_toast_setup.py"
+  },
+  {
+    "name": "SweetenCoffee",
+    "kind": "composite",
+    "steps": 1950,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/brewing/sweeten_coffee.py"
+  },
+  {
+    "name": "SweetenHotChocolate",
+    "kind": "composite",
+    "steps": 2100,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/preparing_hot_chocolate/sweeten_hot_chocolate.py"
+  },
+  {
+    "name": "ThawInSink",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/defrosting_food/thaw_in_sink.py"
+  },
+  {
+    "name": "TiltPan",
+    "kind": "composite",
+    "steps": 600,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/sauteing_vegetables/tilt_pan.py"
+  },
+  {
+    "name": "ToastBagel",
+    "kind": "composite",
+    "steps": 2250,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/toasting_bread/toast_bagel.py"
+  },
+  {
+    "name": "ToastBaguette",
+    "kind": "composite",
+    "steps": 3900,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/toasting_bread/toast_baguette.py"
+  },
+  {
+    "name": "ToastHeatableIngredients",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/preparing_sandwiches/toast_heatable_ingredients.py"
+  },
+  {
+    "name": "ToastOnCorrectRack",
+    "kind": "composite",
+    "steps": 3900,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/toasting_bread/toast_on_correct_rack.py"
+  },
+  {
+    "name": "ToastOneSlotPair",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/toasting_bread/toast_one_slot_pair.py"
+  },
+  {
+    "name": "ToasterOvenBroilFish",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/broiling_fish/toaster_oven_broil_fish.py"
+  },
+  {
+    "name": "TongBuffetSetup",
+    "kind": "composite",
+    "steps": 2400,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/arranging_buffet/tong_buffet_setup.py"
+  },
+  {
+    "name": "TransportCookware",
+    "kind": "composite",
+    "steps": 2850,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/washing_dishes/transport_cookware.py"
+  },
+  {
+    "name": "TurnOffSimmeredSauceHeat",
+    "kind": "composite",
+    "steps": 1500,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/simmering_sauces/turn_off_simmered_sauce_heat.py"
+  },
+  {
+    "name": "UtensilShuffle",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/tidying_cabinets_and_drawers/utensil_shuffle.py"
+  },
+  {
+    "name": "VeggieDipPrep",
+    "kind": "composite",
+    "steps": 3150,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/snack_preparation/veggie_dip_prep.py"
+  },
+  {
+    "name": "WaffleReheat",
+    "kind": "composite",
+    "steps": 4050,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/reheating_food/waffle_reheat.py"
+  },
+  {
+    "name": "WarmCroissant",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/reheating_food/warm_croissant.py"
+  },
+  {
+    "name": "WashFish",
+    "kind": "composite",
+    "steps": 1350,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/broiling_fish/wash_fish.py"
+  },
+  {
+    "name": "WashFruitColander",
+    "kind": "composite",
+    "steps": 3150,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/washing_fruits_and_vegetables/wash_fruit_colander.py"
+  },
+  {
+    "name": "WashInSaucepan",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/washing_fruits_and_vegetables/wash_in_saucepan.py"
+  },
+  {
+    "name": "WashLettuce",
+    "kind": "composite",
+    "steps": 1650,
+    "pretrain": true,
+    "target": "composite_seen",
+    "path": "composite/making_salads/wash_lettuce.py"
+  },
+  {
+    "name": "WeighIngredients",
+    "kind": "composite",
+    "steps": 3000,
+    "pretrain": false,
+    "target": "composite_unseen",
+    "path": "composite/measuring_ingredients/weigh_ingredients.py"
+  },
+  {
+    "name": "WipeTable",
+    "kind": "composite",
+    "steps": null,
+    "pretrain": false,
+    "target": "",
+    "path": "composite/sanitizing_surface/wipe_table.py"
+  },
+  {
+    "name": "YogurtDelightPrep",
+    "kind": "composite",
+    "steps": 2250,
+    "pretrain": true,
+    "target": "",
+    "path": "composite/snack_preparation/yogurt_delight_prep.py"
+  }
+]
