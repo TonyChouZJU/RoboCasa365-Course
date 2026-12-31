@@ -1,26 +1,22 @@
 {
   "name": "robocasa365-course",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "RoboCasa365 交互式中文自学课程",
   "scripts": {
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "npm test && npm run build && gh-pages -d dist --dotfiles",
+    "test:browser": "node tests/browser.cjs",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\" tests/*.mjs tests/*.cjs index.html vite.config.ts tsconfig.json"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/TonyChouZJU/RoboCasa365-Course.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "type": "module",
-  "bugs": {
-    "url": "https://github.com/TonyChouZJU/RoboCasa365-Course/issues"
-  },
-  "homepage": "https://github.com/TonyChouZJU/RoboCasa365-Course#readme",
+  "homepage": "https://tonychouzju.github.io/RoboCasa365-Course/",
   "dependencies": {
     "@fontsource-variable/inter": "^6.0.2",
     "@fontsource/jetbrains-mono": "^6.0.2",
@@ -36,7 +32,11 @@
     "@types/react-dom": "^19.3.0",
     "@types/three": "^0.188.0",
     "@vitejs/plugin-react": "^6.4.0",
+    "gh-pages": "^6.3.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"
-  }
+  },
+  "private": true
 }

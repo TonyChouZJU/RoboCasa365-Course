@@ -1,0 +1,1462 @@
+{
+  "MakeIceLemonade": [
+    "制作冰柠檬水",
+    "饮料加冰"
+  ],
+  "PlaceEqualIceCubes": [
+    "均分冰块",
+    "饮料加冰"
+  ],
+  "PlaceIceInCup": [
+    "往杯里放冰块",
+    "饮料加冰"
+  ],
+  "RetrieveIceTray": [
+    "取出冰格",
+    "饮料加冰"
+  ],
+  "ArrangeBuffetDessert": [
+    "摆放自助餐甜点",
+    "布置自助餐"
+  ],
+  "CutBuffetPizza": [
+    "分切披萨",
+    "布置自助餐"
+  ],
+  "DivideBuffetTrays": [
+    "分配餐盘",
+    "布置自助餐"
+  ],
+  "PlaceBeveragesTogether": [
+    "把饮料摆在一起",
+    "布置自助餐"
+  ],
+  "TongBuffetSetup": [
+    "布置取餐夹",
+    "布置自助餐"
+  ],
+  "GatherTableware": [
+    "收集餐具",
+    "整理橱柜"
+  ],
+  "ResetCabinetDoors": [
+    "复位柜门",
+    "整理橱柜"
+  ],
+  "StackCans": [
+    "叠放罐头",
+    "整理橱柜"
+  ],
+  "CategorizeCondiments": [
+    "分类调味品",
+    "整理调味品"
+  ],
+  "LineUpCondiments": [
+    "排列调味品",
+    "整理调味品"
+  ],
+  "OrganizeCondiments": [
+    "收纳调味品",
+    "整理调味品"
+  ],
+  "CookieDoughPrep": [
+    "准备饼干面团",
+    "烘焙"
+  ],
+  "CoolBakedCake": [
+    "冷却烤好的蛋糕",
+    "烘焙"
+  ],
+  "CoolBakedCookies": [
+    "冷却烤好的饼干",
+    "烘焙"
+  ],
+  "CupcakeCleanup": [
+    "清理纸杯蛋糕",
+    "烘焙"
+  ],
+  "MixCakeFrosting": [
+    "混合蛋糕糖霜",
+    "烘焙"
+  ],
+  "OrganizeBakingIngredients": [
+    "整理烘焙原料",
+    "烘焙"
+  ],
+  "PastryDisplay": [
+    "摆放糕点",
+    "烘焙"
+  ],
+  "BoilCorn": [
+    "煮玉米",
+    "水煮与烧水"
+  ],
+  "BoilEggs": [
+    "煮鸡蛋",
+    "水煮与烧水"
+  ],
+  "BoilPot": [
+    "用锅烧水",
+    "水煮与烧水"
+  ],
+  "CoolKettle": [
+    "冷却水壶",
+    "水煮与烧水"
+  ],
+  "FillKettle": [
+    "给水壶加水",
+    "水煮与烧水"
+  ],
+  "HeatMultipleWater": [
+    "分批加热水",
+    "水煮与烧水"
+  ],
+  "PlaceLidToBoil": [
+    "盖上锅盖煮沸",
+    "水煮与烧水"
+  ],
+  "StartElectricKettle": [
+    "启动电热水壶",
+    "水煮与烧水"
+  ],
+  "ArrangeTea": [
+    "布置茶具",
+    "冲泡"
+  ],
+  "DeliverBrewedCoffee": [
+    "送出泡好的咖啡",
+    "冲泡"
+  ],
+  "KettleBoiling": [
+    "用水壶烧水",
+    "冲泡"
+  ],
+  "OrganizeCoffeeCondiments": [
+    "整理咖啡配料",
+    "冲泡"
+  ],
+  "PrepareCoffee": [
+    "准备咖啡",
+    "冲泡"
+  ],
+  "SweetenCoffee": [
+    "给咖啡加糖",
+    "冲泡"
+  ],
+  "OvenBroilFish": [
+    "用烤箱烤鱼",
+    "烤鱼"
+  ],
+  "PrepareBroilingStation": [
+    "准备烤鱼工作台",
+    "烤鱼"
+  ],
+  "RemoveBroiledFish": [
+    "取出烤好的鱼",
+    "烤鱼"
+  ],
+  "ToasterOvenBroilFish": [
+    "用小烤箱烤鱼",
+    "烤鱼"
+  ],
+  "WashFish": [
+    "清洗鱼",
+    "烤鱼"
+  ],
+  "ArrangeCuttingFruits": [
+    "摆好待切水果",
+    "切配食材"
+  ],
+  "ArrangeVegetables": [
+    "摆放蔬菜",
+    "切配食材"
+  ],
+  "BreadSetupSlicing": [
+    "准备切面包",
+    "切配食材"
+  ],
+  "ClearCuttingBoard": [
+    "清空砧板",
+    "切配食材"
+  ],
+  "MeatTransfer": [
+    "转移肉类",
+    "切配食材"
+  ],
+  "OrganizeVegetables": [
+    "整理蔬菜",
+    "切配食材"
+  ],
+  "CuttingToolSelection": [
+    "选择切菜工具",
+    "切菜"
+  ],
+  "GatherCuttingTools": [
+    "收集切菜工具",
+    "切菜"
+  ],
+  "CleanBlenderJug": [
+    "清洗搅拌杯",
+    "清洁设备"
+  ],
+  "PrepFridgeForCleaning": [
+    "准备清洁冰箱",
+    "清洁设备"
+  ],
+  "PrepSinkForCleaning": [
+    "准备清洁水槽",
+    "清洁设备"
+  ],
+  "ClearFoodWaste": [
+    "清除食物残渣",
+    "清洁水槽"
+  ],
+  "ClearSinkArea": [
+    "清理水槽周围",
+    "清洁水槽"
+  ],
+  "RinseSinkBasin": [
+    "冲洗水槽",
+    "清洁水槽"
+  ],
+  "BowlAndCup": [
+    "收拾碗和杯子",
+    "清理餐桌"
+  ],
+  "CandleCleanup": [
+    "清理蜡烛",
+    "清理餐桌"
+  ],
+  "ClearReceptaclesForCleaning": [
+    "清空待洗容器",
+    "清理餐桌"
+  ],
+  "ClusterItemsForClearing": [
+    "集中待清理物品",
+    "清理餐桌"
+  ],
+  "CondimentCollection": [
+    "收集调味品",
+    "清理餐桌"
+  ],
+  "DessertAssembly": [
+    "组合甜品",
+    "清理餐桌"
+  ],
+  "DrinkwareConsolidation": [
+    "集中饮具",
+    "清理餐桌"
+  ],
+  "FoodCleanup": [
+    "清理食物",
+    "清理餐桌"
+  ],
+  "DefrostByCategory": [
+    "分类解冻",
+    "解冻食物"
+  ],
+  "MicrowaveThawing": [
+    "用微波炉解冻",
+    "解冻食物"
+  ],
+  "MicrowaveThawingFridge": [
+    "从冰箱转到微波炉解冻",
+    "解冻食物"
+  ],
+  "MoveToCounter": [
+    "移到台面",
+    "解冻食物"
+  ],
+  "QuickThaw": [
+    "快速解冻",
+    "解冻食物"
+  ],
+  "ThawInSink": [
+    "在水槽中解冻",
+    "解冻食物"
+  ],
+  "BuildAppetizerPlate": [
+    "制作开胃菜拼盘",
+    "装盘"
+  ],
+  "DisplayMeatVariety": [
+    "展示各类肉品",
+    "装盘"
+  ],
+  "MeatSkewerAssembly": [
+    "组合肉串",
+    "装盘"
+  ],
+  "MixedFruitPlatter": [
+    "制作水果拼盘",
+    "装盘"
+  ],
+  "AssembleCookingArray": [
+    "准备烹饪用具",
+    "煎制"
+  ],
+  "DistributeSteakOnPans": [
+    "把牛排分到多个锅中",
+    "煎制"
+  ],
+  "FryingPanAdjustment": [
+    "调整煎锅",
+    "煎制"
+  ],
+  "MealPrepStaging": [
+    "准备烹饪工位",
+    "煎制"
+  ],
+  "PressChicken": [
+    "按压鸡肉",
+    "煎制"
+  ],
+  "RotatePan": [
+    "旋转锅具",
+    "煎制"
+  ],
+  "SearingMeat": [
+    "煎烤肉类",
+    "煎制"
+  ],
+  "SetupFrying": [
+    "准备煎制",
+    "煎制"
+  ],
+  "AddLemonToFish": [
+    "给鱼配柠檬",
+    "装饰菜品"
+  ],
+  "AddSugarCubes": [
+    "添加方糖",
+    "装饰菜品"
+  ],
+  "GarnishCake": [
+    "装饰蛋糕",
+    "装饰菜品"
+  ],
+  "GarnishCupcake": [
+    "装饰纸杯蛋糕",
+    "装饰菜品"
+  ],
+  "GarnishPancake": [
+    "装饰薄煎饼",
+    "装饰菜品"
+  ],
+  "CloseBlenderLid": [
+    "盖上搅拌机盖",
+    "搅拌机"
+  ],
+  "OpenBlenderLid": [
+    "打开搅拌机盖",
+    "搅拌机"
+  ],
+  "TurnOnBlender": [
+    "开启搅拌机",
+    "搅拌机"
+  ],
+  "CoffeeServeMug": [
+    "取出咖啡杯",
+    "咖啡机"
+  ],
+  "CoffeeSetupMug": [
+    "摆放咖啡杯",
+    "咖啡机"
+  ],
+  "StartCoffeeMachine": [
+    "启动咖啡机",
+    "咖啡机"
+  ],
+  "CloseCabinet": [
+    "关闭橱柜",
+    "开关门"
+  ],
+  "CloseDishwasher": [
+    "关闭洗碗机门",
+    "开关门"
+  ],
+  "CloseFridge": [
+    "关闭冰箱门",
+    "开关门"
+  ],
+  "CloseMicrowave": [
+    "关闭微波炉门",
+    "开关门"
+  ],
+  "CloseOven": [
+    "关闭烤箱门",
+    "开关门"
+  ],
+  "CloseToasterOvenDoor": [
+    "关闭小烤箱门",
+    "开关门"
+  ],
+  "OpenCabinet": [
+    "打开橱柜",
+    "开关门"
+  ],
+  "OpenDishwasher": [
+    "打开洗碗机门",
+    "开关门"
+  ],
+  "OpenFridge": [
+    "打开冰箱门",
+    "开关门"
+  ],
+  "OpenMicrowave": [
+    "打开微波炉门",
+    "开关门"
+  ],
+  "OpenOven": [
+    "打开烤箱门",
+    "开关门"
+  ],
+  "OpenToasterOvenDoor": [
+    "打开小烤箱门",
+    "开关门"
+  ],
+  "CloseDrawer": [
+    "关闭抽屉",
+    "抽屉与滑轨"
+  ],
+  "CloseFridgeDrawer": [
+    "关闭冰箱抽屉",
+    "抽屉与滑轨"
+  ],
+  "OpenDrawer": [
+    "打开抽屉",
+    "抽屉与滑轨"
+  ],
+  "OpenFridgeDrawer": [
+    "打开冰箱抽屉",
+    "抽屉与滑轨"
+  ],
+  "SlideDishwasherRack": [
+    "滑动洗碗机碗架",
+    "抽屉与滑轨"
+  ],
+  "CloseElectricKettleLid": [
+    "盖上电热水壶盖",
+    "电热水壶"
+  ],
+  "OpenElectricKettleLid": [
+    "打开电热水壶盖",
+    "电热水壶"
+  ],
+  "TurnOnElectricKettle": [
+    "开启电热水壶",
+    "电热水壶"
+  ],
+  "TurnOffMicrowave": [
+    "关闭微波炉",
+    "微波炉"
+  ],
+  "TurnOnMicrowave": [
+    "开启微波炉",
+    "微波炉"
+  ],
+  "NavigateKitchen": [
+    "在厨房内移动",
+    "导航"
+  ],
+  "PreheatOven": [
+    "预热烤箱",
+    "烤箱"
+  ],
+  "SlideOvenRack": [
+    "滑动烤箱架",
+    "烤箱"
+  ],
+  "CheesyBread": [
+    "在面包上放芝士",
+    "抓取与放置"
+  ],
+  "MakeIcedCoffee": [
+    "制作冰咖啡",
+    "抓取与放置"
+  ],
+  "PackDessert": [
+    "打包甜点",
+    "抓取与放置"
+  ],
+  "PickPlaceCabinetToCounter": [
+    "从橱柜放到台面",
+    "抓取与放置"
+  ],
+  "PickPlaceCounterToBlender": [
+    "从台面放入搅拌机",
+    "抓取与放置"
+  ],
+  "PickPlaceCounterToCabinet": [
+    "从台面放入橱柜",
+    "抓取与放置"
+  ],
+  "PickPlaceCounterToDrawer": [
+    "从台面放入抽屉",
+    "抓取与放置"
+  ],
+  "PickPlaceCounterToMicrowave": [
+    "从台面放入微波炉",
+    "抓取与放置"
+  ],
+  "PickPlaceCounterToOven": [
+    "从台面放入烤箱",
+    "抓取与放置"
+  ],
+  "PickPlaceCounterToSink": [
+    "从台面放入水槽",
+    "抓取与放置"
+  ],
+  "PickPlaceCounterToStandMixer": [
+    "从台面放入厨师机",
+    "抓取与放置"
+  ],
+  "PickPlaceCounterToStove": [
+    "从台面放到炉灶",
+    "抓取与放置"
+  ],
+  "PickPlaceCounterToToasterOven": [
+    "从台面放入小烤箱",
+    "抓取与放置"
+  ],
+  "PickPlaceDrawerToCounter": [
+    "从抽屉放到台面",
+    "抓取与放置"
+  ],
+  "PickPlaceFridgeDrawerToShelf": [
+    "从冰箱抽屉放到隔板",
+    "抓取与放置"
+  ],
+  "PickPlaceFridgeShelfToDrawer": [
+    "从冰箱隔板放入抽屉",
+    "抓取与放置"
+  ],
+  "PickPlaceMicrowaveToCounter": [
+    "从微波炉放到台面",
+    "抓取与放置"
+  ],
+  "PickPlaceSinkToCounter": [
+    "从水槽放到台面",
+    "抓取与放置"
+  ],
+  "PickPlaceStoveToCounter": [
+    "从炉灶放到台面",
+    "抓取与放置"
+  ],
+  "PickPlaceToasterOvenToCounter": [
+    "从小烤箱放到台面",
+    "抓取与放置"
+  ],
+  "PickPlaceToasterToCounter": [
+    "从烤面包机放到台面",
+    "抓取与放置"
+  ],
+  "AdjustWaterTemperature": [
+    "调节水温",
+    "水槽"
+  ],
+  "TurnOffSinkFaucet": [
+    "关闭水龙头",
+    "水槽"
+  ],
+  "TurnOnSinkFaucet": [
+    "打开水龙头",
+    "水槽"
+  ],
+  "TurnSinkSpout": [
+    "转动出水管",
+    "水槽"
+  ],
+  "CloseStandMixerHead": [
+    "放下厨师机机头",
+    "厨师机"
+  ],
+  "OpenStandMixerHead": [
+    "抬起厨师机机头",
+    "厨师机"
+  ],
+  "LowerHeat": [
+    "调小火力",
+    "炉灶"
+  ],
+  "TurnOffStove": [
+    "关闭炉灶",
+    "炉灶"
+  ],
+  "TurnOnStove": [
+    "打开炉灶",
+    "炉灶"
+  ],
+  "TurnOnToaster": [
+    "开启烤面包机",
+    "烤面包机"
+  ],
+  "AdjustToasterOvenTemperature": [
+    "调节小烤箱温度",
+    "小烤箱"
+  ],
+  "SlideToasterOvenRack": [
+    "滑动小烤箱烤架",
+    "小烤箱"
+  ],
+  "TurnOnToasterOven": [
+    "开启小烤箱",
+    "小烤箱"
+  ],
+  "LoadDishwasher": [
+    "装入待洗餐具",
+    "洗碗机"
+  ],
+  "PrepareDishwasher": [
+    "准备洗碗机",
+    "洗碗机"
+  ],
+  "CreateChildFriendlyFridge": [
+    "布置儿童友好的冰箱",
+    "冰箱收纳"
+  ],
+  "LoadCondimentsInFridge": [
+    "将调味品装入冰箱",
+    "冰箱收纳"
+  ],
+  "LoadFridgeByType": [
+    "按类别装入冰箱",
+    "冰箱收纳"
+  ],
+  "LoadFridgeFifo": [
+    "按先进先出原则收纳",
+    "冰箱收纳"
+  ],
+  "LoadPreparedFood": [
+    "存放备好的食物",
+    "冰箱收纳"
+  ],
+  "MoveFreezerToFridge": [
+    "从冷冻室移到冷藏室",
+    "冰箱收纳"
+  ],
+  "PlaceVeggiesInDrawer": [
+    "把蔬菜放进抽屉",
+    "冰箱收纳"
+  ],
+  "RearrangeFridgeItems": [
+    "重新整理冰箱",
+    "冰箱收纳"
+  ],
+  "ChooseRipeFruit": [
+    "挑选成熟水果",
+    "榨果汁"
+  ],
+  "FillBlenderJug": [
+    "填装搅拌杯",
+    "榨果汁"
+  ],
+  "JuiceFruitReamer": [
+    "用榨汁器取汁",
+    "榨果汁"
+  ],
+  "PrepareCheeseStation": [
+    "准备芝士操作台",
+    "制作沙拉"
+  ],
+  "WashLettuce": [
+    "清洗生菜",
+    "制作沙拉"
+  ],
+  "AddIceCubes": [
+    "添加冰块",
+    "制作冰沙"
+  ],
+  "AddSweetener": [
+    "添加甜味剂",
+    "制作冰沙"
+  ],
+  "BlendIngredients": [
+    "搅拌原料",
+    "制作冰沙"
+  ],
+  "PlaceStraw": [
+    "放入吸管",
+    "制作冰沙"
+  ],
+  "PrepareSmoothie": [
+    "准备冰沙",
+    "制作冰沙"
+  ],
+  "ArrangeTeaAccompaniments": [
+    "摆放茶点",
+    "泡茶"
+  ],
+  "ServeTea": [
+    "上茶",
+    "泡茶"
+  ],
+  "StrainerSetup": [
+    "准备滤网",
+    "泡茶"
+  ],
+  "BreadSelection": [
+    "选择面包",
+    "制作吐司"
+  ],
+  "PrepareToast": [
+    "准备吐司",
+    "制作吐司"
+  ],
+  "SweetSavoryToastSetup": [
+    "准备甜咸吐司",
+    "制作吐司"
+  ],
+  "ClearFreezer": [
+    "清空冷冻室",
+    "冷冻室收纳"
+  ],
+  "FreezeBottledWaters": [
+    "冷冻瓶装水",
+    "冷冻室收纳"
+  ],
+  "FreezeIceTray": [
+    "冷冻冰格",
+    "冷冻室收纳"
+  ],
+  "MaximizeFreezerSpace": [
+    "整理冷冻空间",
+    "冷冻室收纳"
+  ],
+  "MoveFridgeToFreezer": [
+    "从冷藏室移到冷冻室",
+    "冷冻室收纳"
+  ],
+  "MoveToFreezerDrawer": [
+    "移入冷冻抽屉",
+    "冷冻室收纳"
+  ],
+  "ReorganizeFrozenVegetables": [
+    "整理冷冻蔬菜",
+    "冷冻室收纳"
+  ],
+  "SeparateFreezerRack": [
+    "分隔冷冻层架",
+    "冷冻室收纳"
+  ],
+  "ChooseMeasuringCup": [
+    "选择量杯",
+    "计量食材"
+  ],
+  "OrganizeMeasuringCups": [
+    "整理量杯",
+    "计量食材"
+  ],
+  "WeighIngredients": [
+    "称量食材",
+    "计量食材"
+  ],
+  "PrepForTenderizing": [
+    "准备嫩化肉类",
+    "肉类处理"
+  ],
+  "PrepMarinatingMeat": [
+    "准备腌肉",
+    "肉类处理"
+  ],
+  "FilterMicrowavableItem": [
+    "筛选可微波物品",
+    "微波加热"
+  ],
+  "MicrowaveCorrectMeal": [
+    "用微波炉加热指定餐食",
+    "微波加热"
+  ],
+  "MicrowaveDefrostMeat": [
+    "微波解冻肉类",
+    "微波加热"
+  ],
+  "PlaceMicrowaveSafeItem": [
+    "放入可微波物品",
+    "微波加热"
+  ],
+  "ReheatMeal": [
+    "加热餐食",
+    "微波加热"
+  ],
+  "ReturnHeatedFood": [
+    "送回加热后的食物",
+    "微波加热"
+  ],
+  "ColorfulSalsa": [
+    "制作彩色莎莎酱",
+    "混合搅拌"
+  ],
+  "MakeBananaMilkshake": [
+    "制作香蕉奶昔",
+    "混合搅拌"
+  ],
+  "SpicyMarinade": [
+    "制作辣味腌料",
+    "混合搅拌"
+  ],
+  "BlendSalsaMix": [
+    "搅拌莎莎酱",
+    "混合原料"
+  ],
+  "BlendVegetableSauce": [
+    "搅拌蔬菜酱",
+    "混合原料"
+  ],
+  "CheeseMixing": [
+    "混合芝士",
+    "混合原料"
+  ],
+  "MakeCheesecakeFilling": [
+    "制作芝士蛋糕馅",
+    "混合原料"
+  ],
+  "MakeChocolateMilk": [
+    "制作巧克力牛奶",
+    "混合原料"
+  ],
+  "PrepareVeggieDip": [
+    "准备蔬菜蘸酱",
+    "混合原料"
+  ],
+  "EmptyDishRack": [
+    "清空沥水架",
+    "整理碗碟"
+  ],
+  "OrganizeMugsByHandle": [
+    "按杯柄整理杯子",
+    "整理碗碟"
+  ],
+  "StackBowlsCabinet": [
+    "在柜内叠放碗",
+    "整理碗碟"
+  ],
+  "RecycleBottlesBySize": [
+    "按大小回收瓶子",
+    "回收分类"
+  ],
+  "RecycleBottlesByType": [
+    "按类型回收瓶子",
+    "回收分类"
+  ],
+  "RecycleSodaCans": [
+    "回收汽水罐",
+    "回收分类"
+  ],
+  "RecycleStackedYogurt": [
+    "回收叠放的酸奶盒",
+    "回收分类"
+  ],
+  "ArrangeUtensilsByType": [
+    "按类别整理餐具",
+    "整理餐具"
+  ],
+  "ClusterUtensilsInDrawer": [
+    "在抽屉内集中餐具",
+    "整理餐具"
+  ],
+  "OrganizeMetallicUtensils": [
+    "整理金属餐具",
+    "整理餐具"
+  ],
+  "PackFoodByTemp": [
+    "按温度打包食物",
+    "打包午餐"
+  ],
+  "PackFruitContainer": [
+    "打包水果盒",
+    "打包午餐"
+  ],
+  "PackIdenticalLunches": [
+    "打包相同的午餐",
+    "打包午餐"
+  ],
+  "PackSnack": [
+    "打包零食",
+    "打包午餐"
+  ],
+  "BalancedMealPrep": [
+    "准备均衡餐食",
+    "餐食摆盘"
+  ],
+  "PlateSteakMeal": [
+    "牛排摆盘",
+    "餐食摆盘"
+  ],
+  "PlateStoreDinner": [
+    "晚餐装盘与收纳",
+    "餐食摆盘"
+  ],
+  "DistributeChicken": [
+    "分配鸡肉",
+    "餐食分装"
+  ],
+  "PortionFruitBowl": [
+    "分装水果碗",
+    "餐食分装"
+  ],
+  "PortionHotDogs": [
+    "分装热狗",
+    "餐食分装"
+  ],
+  "PortionInTupperware": [
+    "分装到保鲜盒",
+    "餐食分装"
+  ],
+  "PortionOnSize": [
+    "按大小分装",
+    "餐食分装"
+  ],
+  "PortionYogurt": [
+    "分装酸奶",
+    "餐食分装"
+  ],
+  "ScalePortioning": [
+    "用秤分装",
+    "餐食分装"
+  ],
+  "AddMarshmallow": [
+    "添加棉花糖",
+    "热巧克力"
+  ],
+  "SweetenHotChocolate": [
+    "给热巧克力加糖",
+    "热巧克力"
+  ],
+  "BlendMarinade": [
+    "混合腌料",
+    "准备腌料"
+  ],
+  "GatherMarinadeIngredients": [
+    "收集腌料成分",
+    "准备腌料"
+  ],
+  "PlaceMeatInMarinade": [
+    "将肉放入腌料",
+    "准备腌料"
+  ],
+  "GatherVegetables": [
+    "收集蔬菜",
+    "制作三明治"
+  ],
+  "HeatKebabSandwich": [
+    "加热烤肉三明治",
+    "制作三明治"
+  ],
+  "HotDogSetup": [
+    "准备热狗",
+    "制作三明治"
+  ],
+  "PrepareSandwichStation": [
+    "准备三明治操作台",
+    "制作三明治"
+  ],
+  "PrepareSausageCheese": [
+    "准备香肠和芝士",
+    "制作三明治"
+  ],
+  "ToastHeatableIngredients": [
+    "烘烤可加热的食材",
+    "制作三明治"
+  ],
+  "HeatMug": [
+    "加热杯子",
+    "再加热"
+  ],
+  "MakeLoadedPotato": [
+    "制作夹馅土豆",
+    "再加热"
+  ],
+  "ReheatMeatOnStove": [
+    "在炉灶上加热肉类",
+    "再加热"
+  ],
+  "SimmeringSauce": [
+    "煨煮酱汁",
+    "再加热"
+  ],
+  "WaffleReheat": [
+    "加热华夫饼",
+    "再加热"
+  ],
+  "WarmCroissant": [
+    "加热可颂",
+    "再加热"
+  ],
+  "BeverageSorting": [
+    "分类饮料",
+    "补充物资"
+  ],
+  "FreshProduceOrganization": [
+    "整理生鲜",
+    "补充物资"
+  ],
+  "RefillCondimentStation": [
+    "补充调味品",
+    "补充物资"
+  ],
+  "RestockBowls": [
+    "补充碗碟",
+    "补充物资"
+  ],
+  "RestockCannedFood": [
+    "补充罐头",
+    "补充物资"
+  ],
+  "RestockPantry": [
+    "补充储藏柜物资",
+    "补充物资"
+  ],
+  "RestockSinkSupplies": [
+    "补充水槽用品",
+    "补充物资"
+  ],
+  "StockingBreakfastFoods": [
+    "补充早餐食品",
+    "补充物资"
+  ],
+  "RemoveCuttingBoardItems": [
+    "移走砧板上的物品",
+    "砧板消毒"
+  ],
+  "RinseCuttingBoard": [
+    "冲洗砧板",
+    "砧板消毒"
+  ],
+  "SanitizePrepCuttingBoard": [
+    "准备消毒砧板",
+    "砧板消毒"
+  ],
+  "ScrubCuttingBoard": [
+    "刷洗砧板",
+    "砧板消毒"
+  ],
+  "ArrangeSinkSanitization": [
+    "布置水槽消毒用品",
+    "表面消毒"
+  ],
+  "CleanMicrowave": [
+    "清洁微波炉",
+    "表面消毒"
+  ],
+  "CountertopCleanup": [
+    "清洁台面",
+    "表面消毒"
+  ],
+  "PrepForSanitizing": [
+    "准备消毒",
+    "表面消毒"
+  ],
+  "SanitizeSink": [
+    "给水槽消毒",
+    "表面消毒"
+  ],
+  "WipeTable": [
+    "擦桌子",
+    "表面消毒"
+  ],
+  "AdjustHeat": [
+    "调整火力",
+    "炒蔬菜"
+  ],
+  "ButterOnPan": [
+    "往锅里放黄油",
+    "炒蔬菜"
+  ],
+  "PlaceVegetablesEvenly": [
+    "均匀铺放蔬菜",
+    "炒蔬菜"
+  ],
+  "PreheatPot": [
+    "预热锅具",
+    "炒蔬菜"
+  ],
+  "ShakePan": [
+    "晃动锅具",
+    "炒蔬菜"
+  ],
+  "StirVegetables": [
+    "翻炒蔬菜",
+    "炒蔬菜"
+  ],
+  "TiltPan": [
+    "倾斜锅具",
+    "炒蔬菜"
+  ],
+  "LemonSeasoningFish": [
+    "给鱼加柠檬调味",
+    "调味"
+  ],
+  "SeasoningSteak": [
+    "给牛排调味",
+    "调味"
+  ],
+  "SetUpSpiceStation": [
+    "准备香料台",
+    "调味"
+  ],
+  "DeliverStraw": [
+    "递送吸管",
+    "饮品服务"
+  ],
+  "MatchCupAndDrink": [
+    "匹配杯子和饮料",
+    "饮品服务"
+  ],
+  "PrepareCocktailStation": [
+    "准备鸡尾酒操作台",
+    "饮品服务"
+  ],
+  "PrepareDrinkStation": [
+    "准备饮品台",
+    "饮品服务"
+  ],
+  "ServeMealJuice": [
+    "上果汁",
+    "饮品服务"
+  ],
+  "SetupSodaBowl": [
+    "准备汽水碗",
+    "饮品服务"
+  ],
+  "AlcoholServingPrep": [
+    "准备酒水",
+    "上菜"
+  ],
+  "DessertUpgrade": [
+    "改良甜品",
+    "上菜"
+  ],
+  "PanTransfer": [
+    "转移锅具",
+    "上菜"
+  ],
+  "PlaceFoodInBowls": [
+    "将食物放入碗中",
+    "上菜"
+  ],
+  "PrepareSoupServing": [
+    "准备上汤",
+    "上菜"
+  ],
+  "ServeSteak": [
+    "端上牛排",
+    "上菜"
+  ],
+  "AlignSilverware": [
+    "对齐餐具",
+    "摆放餐桌"
+  ],
+  "ArrangeBreadBasket": [
+    "摆放面包篮",
+    "摆放餐桌"
+  ],
+  "ArrangeBreadBowl": [
+    "摆放面包碗",
+    "摆放餐桌"
+  ],
+  "ArrangeDrinkware": [
+    "摆放饮具",
+    "摆放餐桌"
+  ],
+  "BeverageOrganization": [
+    "整理饮料",
+    "摆放餐桌"
+  ],
+  "DateNight": [
+    "布置约会晚餐",
+    "摆放餐桌"
+  ],
+  "SeasoningSpiceSetup": [
+    "准备调味料",
+    "摆放餐桌"
+  ],
+  "SetBowlsForSoup": [
+    "摆放汤碗",
+    "摆放餐桌"
+  ],
+  "SetupBowls": [
+    "摆放碗具",
+    "摆放餐桌"
+  ],
+  "SetupButterPlate": [
+    "准备黄油碟",
+    "摆放餐桌"
+  ],
+  "SetupFruitBowl": [
+    "准备水果碗",
+    "摆放餐桌"
+  ],
+  "SetupWineGlasses": [
+    "摆放酒杯",
+    "摆放餐桌"
+  ],
+  "SizeSorting": [
+    "按大小分类",
+    "摆放餐桌"
+  ],
+  "TurnOffSimmeredSauceHeat": [
+    "关闭煨煮酱汁的炉火",
+    "煨煮酱汁"
+  ],
+  "CleanBoard": [
+    "清洁砧板",
+    "切肉"
+  ],
+  "RetrieveMeat": [
+    "取出肉类",
+    "切肉"
+  ],
+  "SetUpCuttingStation": [
+    "布置切配工作台",
+    "切肉"
+  ],
+  "AddToSoupPot": [
+    "往汤锅添加食材",
+    "慢炖"
+  ],
+  "BeginSlowCooking": [
+    "开始慢炖",
+    "慢炖"
+  ],
+  "StopSlowCooking": [
+    "停止慢炖",
+    "慢炖"
+  ],
+  "BreadAndCheese": [
+    "面包与芝士",
+    "准备点心"
+  ],
+  "CerealAndBowl": [
+    "麦片与碗",
+    "准备点心"
+  ],
+  "MakeFruitBowl": [
+    "制作水果碗",
+    "准备点心"
+  ],
+  "VeggieDipPrep": [
+    "准备蔬菜蘸酱",
+    "准备点心"
+  ],
+  "YogurtDelightPrep": [
+    "准备酸奶甜品",
+    "准备点心"
+  ],
+  "SeparateRawIngredients": [
+    "分开生鲜食材",
+    "分类食材"
+  ],
+  "SortBreakfastIngredients": [
+    "分类早餐食材",
+    "分类食材"
+  ],
+  "MultistepSteaming": [
+    "多步骤蒸制",
+    "蒸制食物"
+  ],
+  "SteamFish": [
+    "蒸鱼",
+    "蒸制食物"
+  ],
+  "SteamInMicrowave": [
+    "用微波炉蒸制",
+    "蒸制食物"
+  ],
+  "PrepareVeggiesForSteaming": [
+    "准备待蒸蔬菜",
+    "蒸蔬菜"
+  ],
+  "RemoveSteamedVegetables": [
+    "取出蒸好的蔬菜",
+    "蒸蔬菜"
+  ],
+  "SteamVeggiesWithWater": [
+    "用水蒸蔬菜",
+    "蒸蔬菜"
+  ],
+  "FreezeCookedFood": [
+    "冷冻熟食",
+    "存放剩菜"
+  ],
+  "PrepareStoringLeftovers": [
+    "准备存放剩菜",
+    "存放剩菜"
+  ],
+  "StoreDumplings": [
+    "存放饺子",
+    "存放剩菜"
+  ],
+  "StoreLeftoversByType": [
+    "按类型存放剩菜",
+    "存放剩菜"
+  ],
+  "StoreLeftoversInBowl": [
+    "将剩菜放入碗中",
+    "存放剩菜"
+  ],
+  "DrawerUtensilSort": [
+    "分类抽屉内的餐具",
+    "橱柜抽屉整理"
+  ],
+  "OrganizeCleaningSupplies": [
+    "整理清洁用品",
+    "橱柜抽屉整理"
+  ],
+  "PlaceBreakfastItemsAway": [
+    "收起早餐用品",
+    "橱柜抽屉整理"
+  ],
+  "SnackSorting": [
+    "分类零食",
+    "橱柜抽屉整理"
+  ],
+  "UtensilShuffle": [
+    "重新摆放餐具",
+    "橱柜抽屉整理"
+  ],
+  "GetToastedBread": [
+    "取出烤好的面包",
+    "烤面包"
+  ],
+  "PJSandwichPrep": [
+    "准备果酱三明治",
+    "烤面包"
+  ],
+  "ServeWarmCroissant": [
+    "送上热可颂",
+    "烤面包"
+  ],
+  "ToastBagel": [
+    "烘烤贝果",
+    "烤面包"
+  ],
+  "ToastBaguette": [
+    "烘烤法棍",
+    "烤面包"
+  ],
+  "ToastOnCorrectRack": [
+    "选择正确烤架",
+    "烤面包"
+  ],
+  "ToastOneSlotPair": [
+    "同槽烘烤",
+    "烤面包"
+  ],
+  "ClearSink": [
+    "清空水槽",
+    "清洗餐具"
+  ],
+  "CollectWashingSupplies": [
+    "收集洗涤用品",
+    "清洗餐具"
+  ],
+  "DivideBasins": [
+    "划分水槽",
+    "清洗餐具"
+  ],
+  "DryDishes": [
+    "擦干餐具",
+    "清洗餐具"
+  ],
+  "DryDrinkware": [
+    "擦干饮具",
+    "清洗餐具"
+  ],
+  "DumpLeftovers": [
+    "倒掉剩菜",
+    "清洗餐具"
+  ],
+  "PlaceDishesBySink": [
+    "将餐具放在水槽旁",
+    "清洗餐具"
+  ],
+  "PlaceOnDishRack": [
+    "放到沥水架上",
+    "清洗餐具"
+  ],
+  "PreRinseStation": [
+    "布置预冲洗区",
+    "清洗餐具"
+  ],
+  "PreSoakPan": [
+    "浸泡锅具",
+    "清洗餐具"
+  ],
+  "ReturnWashingSupplies": [
+    "归还洗涤用品",
+    "清洗餐具"
+  ],
+  "RinseBowls": [
+    "冲洗碗具",
+    "清洗餐具"
+  ],
+  "RinseFragileItem": [
+    "冲洗易碎物品",
+    "清洗餐具"
+  ],
+  "ScrubBowl": [
+    "刷洗碗",
+    "清洗餐具"
+  ],
+  "SoakSponge": [
+    "浸湿海绵",
+    "清洗餐具"
+  ],
+  "SortingCleanup": [
+    "分类收拾",
+    "清洗餐具"
+  ],
+  "StackBowlsInSink": [
+    "在水槽内叠碗",
+    "清洗餐具"
+  ],
+  "TransportCookware": [
+    "搬运炊具",
+    "清洗餐具"
+  ],
+  "AfterwashSorting": [
+    "洗后分类",
+    "清洗果蔬"
+  ],
+  "AirDryFruit": [
+    "晾干水果",
+    "清洗果蔬"
+  ],
+  "ClearClutter": [
+    "清理杂物",
+    "清洗果蔬"
+  ],
+  "ClearSinkSpace": [
+    "腾出水槽空间",
+    "清洗果蔬"
+  ],
+  "DrainVeggies": [
+    "沥干蔬菜",
+    "清洗果蔬"
+  ],
+  "GatherProduceWashing": [
+    "收集待洗果蔬",
+    "清洗果蔬"
+  ],
+  "PrepareVegetableRoasting": [
+    "准备烤蔬菜",
+    "清洗果蔬"
+  ],
+  "PrewashFoodAssembly": [
+    "集中待洗食材",
+    "清洗果蔬"
+  ],
+  "PrewashFoodSorting": [
+    "清洗前分类",
+    "清洗果蔬"
+  ],
+  "WashFruitColander": [
+    "用滤篮洗水果",
+    "清洗果蔬"
+  ],
+  "WashInSaucepan": [
+    "在锅里清洗",
+    "清洗果蔬"
+  ]
+}
