@@ -14,11 +14,14 @@
 | [04 数据与模仿学习](https://tonychouzju.github.io/RoboCasa365-Course/#lesson/10) | 识别数据划分，读取 LeRobot 示范，检查行为克隆的局限 |
 | [05 策略模型与训练](https://tonychouzju.github.io/RoboCasa365-Course/#lesson/13) | 比较加噪与插值，阅读多任务训练配方，复核论文表 4 |
 | [06 评测与实践](https://tonychouzju.github.io/RoboCasa365-Course/#lesson/16) | 选择实验协议，计算成功率区间，设计并导出对照实验 |
+| [07 MuJoCo 实战](https://tonychouzju.github.io/RoboCasa365-Course/#lesson/19) | 在 PickPlaceCounterToCabinet 采集、训练、闭环评测与回放 |
 
+- [Python 环境和实验代码](practical/README.md) · [下载实验包](https://tonychouzju.github.io/RoboCasa365-Course/cabinet/cabinet-lab.zip) · [训练集与验证集](https://tonychouzju.github.io/RoboCasa365-Course/cabinet/samples.zip)
+- 第 7 章使用官方任务类与 MuJoCo 3.3.1 生成实际轨迹。网页支持逐帧比较全部 50 对测试回合，导入本地实验导出的 .rcp 文件。机器人网格源自 [robosuite](public/cabinet/robosuite-LICENSE.txt)，网页使用精简几何。实验只衡量同一示范附近的起点变化。
 - 按 Ctrl+K 或 ⌘K 搜索课程。当前浏览器的 localStorage 保存进度、收藏和笔记，可把笔记导出为 Markdown。
-- 三维厨房由 Three.js 建模。机械臂使用简化的平面逆运动学，橙子跟随预设轨迹。画面用于解释概念，不运行 MuJoCo、真实策略或碰撞求解。WebGL 2 不可用时显示同一模型预渲染的抓取序列，视角固定。
+- 第 1 章的三维厨房由 Three.js 建模。机械臂使用简化的平面逆运动学，橙子跟随预设轨迹。画面用于解释概念，不运行 MuJoCo、真实策略或碰撞求解。WebGL 2 不可用时显示同一模型预渲染的抓取序列，视角固定。
 - 公式由 KaTeX 生成。坐标实验采用右手系和列向量，数值按未舍入的角度计算，显示结果至多保留三位小数。
-- 训练与评测的示例命令依据官方文档编写。执行前请按上游仓库说明安装依赖，下载相应数据或可信的模型权重。
+- 前六章训练与评测的示例命令依据官方文档编写。执行前请按上游仓库说明安装依赖，下载相应数据或可信的模型权重。
 
 ## 开发与检验
 
@@ -53,3 +56,13 @@ npm run build
 课程按 RoboCasa v1.0.1 的任务定义与数据表组织。网页中的预训练数据总量采用项目主页的概数，各分组时长采用数据文档，实验对比采用论文相应表格的数值。官方后续更新可能改变数据或评测协议。
 
 [RoboCasa 许可](public/RoboCasa-LICENSE.txt) · [第三方组件许可](public/third-party-licenses.txt)
+
+## 更新第 7 章实验数据
+
+在 practical 目录完成默认参数的全流程与 verify.py 检查后，回到仓库根目录，运行下列命令。只改实验源码时只需要重新打包下载文件。提交网页前要确认教学案例、统计数字与测试预期和本次结果一致。
+
+```sh
+node scripts/replay-assets.mjs practical/runs/cabinet/web
+practical/.venv/bin/python scripts/package-lab.py practical/runs/cabinet
+npm test
+```

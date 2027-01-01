@@ -2,3 +2,7 @@ node_modules/
 dist/
 *.local
 .DS_Store
+__pycache__/
+practical/.venv/
+practical/workspace/
+practical/runs/

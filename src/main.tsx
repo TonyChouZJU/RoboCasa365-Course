@@ -36,6 +36,7 @@ import { chapters, lessons, terms, paper, repo, source } from './course'
 import tasks from './tasks.json'
 import taskNames from './taskNames.json'
 import Scene from './Scene'
+import { Replay, Supplement } from './Practical'
 import { CopyBlock, Lab, Formula, download } from './Labs'
 import '@fontsource-variable/inter/index.css'
 import '@fontsource/jetbrains-mono/latin-500.css'
@@ -124,6 +125,7 @@ function Sidebar({
               >
                 <span>{[0, 1, 2].every((i) => done.includes(c * 3 + i)) ? <Check /> : pad(c + 1)}</span>
                 {title}
+                {c === 6 && <small className="rc-new">3D</small>}
                 {show ? <ChevronDown /> : <ChevronRight />}
               </button>
               {show && (
@@ -253,7 +255,16 @@ function LessonPage({
       </div>
       <h1>{l.title}</h1>
       <p className="lead">{l.lead}</p>
-      {id === 0 && <Scene />}
+      {id === 0 && (
+        <>
+          <Scene />
+          <a className="rc-link" href="#lesson/19">
+            <Boxes />
+            动手实战 · 在 MuJoCo 中把罐头放进橱柜 <ArrowRight />
+          </a>
+        </>
+      )}
+      {id === 18 && <Replay />}
       <article>
         {l.blocks.map(([heading, body], i) => (
           <React.Fragment key={heading}>
@@ -289,7 +300,8 @@ function LessonPage({
                   <Text s={ex} />
                 </section>
               ))}
-            {i === 1 && id !== 0 && <Lab id={id} />}
+            {i === 1 && id > 0 && id < 18 && <Lab id={id} />}
+            {id >= 18 && <Supplement id={id} block={i} />}
             {id === 12 && i === 2 && (
               <>
                 <h2>复现多任务训练配方</h2>
@@ -338,7 +350,7 @@ function LessonPage({
           <CheckCircle2 />
           {completed ? '已完成 · 撤销' : '标记为已完成'}
         </button>
-        {id < 17 ? (
+        {id < lessons.length - 1 ? (
           <a className={completed ? 'primary' : 'secondary'} href={lessonUrl(id + 1)}>
             下一节 <ArrowRight />
           </a>
@@ -474,6 +486,11 @@ function LibraryPage({ glossary }: { glossary: boolean }) {
                           <small>{t.name}</small>
                         </span>
                       </a>
+                      {t.name === 'PickPlaceCounterToCabinet' && (
+                        <a className="rc-link" href="#lesson/19">
+                          进入实战 <ArrowRight />
+                        </a>
+                      )}
                     </td>
                     <td>{t.zh[1]}</td>
                     <td>{t.label}</td>

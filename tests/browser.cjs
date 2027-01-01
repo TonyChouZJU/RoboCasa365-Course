@@ -77,9 +77,41 @@ const addr = process.env.BASE || 'http://127.0.0.1:5173/'
     await page.waitForSelector('.mathplot')
     await page.locator('.range input').first().press('Home')
     console.log('3D, notes, search, tasks, terms, quiz progress OK')
+    await page.goto(addr + '#lesson/19')
+    await page.waitForSelector('.rc-jumps button:enabled', { timeout: 30000 })
+    assert.equal(await page.locator('.rc-projection').count(), 0)
+    await page.click('.rc-jumps button:last-child')
+    await page.waitForSelector('.rc-flags strong.yes')
+    await page.click('.rc-tabs button:last-child')
+    await page.waitForSelector('.rc-flags strong:not(.yes)')
+    assert.equal(await page.inputValue('.rc-timeline input'), '179')
+    await page.click('.rc-views button:nth-child(2)')
+    await page.click('.rc-tools [title="全屏查看"]')
+    await page.waitForSelector('.rc-large')
+    await page.keyboard.press('Escape')
+    await page.waitForSelector('.rc-large', { state: 'hidden' })
+    await page.locator('.rc-timeline select').selectOption('0.5')
+    await page.click('.rc-play')
+    await page.waitForFunction(
+      () =>
+        Number(document.querySelector('.rc-timeline input').value) < 179 &&
+        Number(document.querySelector('.rc-timeline input').value) > 0,
+    )
+    await page.click('.rc-play')
+    await page.locator('.rc-head input').setInputFiles('public/cabinet/1003.rcp')
+    await page.waitForSelector('.rc-head option[value=local]', { state: 'attached' })
+    assert.equal(await page.inputValue('.rc-timeline input'), '0')
+    await page.goto(addr + '#lesson/21')
+    await page.waitForSelector('.rc-cases button')
+    assert.equal(await page.locator('.rc-cases button').count(), 50)
+    await page.click('.rc-cases [aria-label="起点 1048"]')
+    await page.click('.rc-detail a')
+    await page.waitForSelector('.rc-jumps button:enabled', { timeout: 30000 })
+    assert.equal(await page.inputValue('.rc-head select'), '1048')
+    console.log('MuJoCo replay, paired controls, local import and case links OK')
     for (const width of [1440, 1024, 901, 720, 390, 320]) {
       await page.setViewportSize({ width, height: 850 })
-      for (let id = 2; id <= 18; id++) {
+      for (let id = 2; id <= 21; id++) {
         await page.evaluate((id) => {
           location.hash = 'lesson/' + id
         }, id)
@@ -88,6 +120,7 @@ const addr = process.env.BASE || 'http://127.0.0.1:5173/'
             document.querySelector('.leaves a[aria-current]')?.getAttribute('href') === '#lesson/' + id,
           id,
         )
+        if (id >= 20) await page.waitForSelector(id === 20 ? '.rc-training' : '.rc-results')
         const data = await page.evaluate(() => [
           document.body.scrollWidth,
           document.querySelector('h1')?.innerText,
@@ -121,6 +154,10 @@ const addr = process.env.BASE || 'http://127.0.0.1:5173/'
       .locator('canvas.offline')
       .evaluate((c) => c.getContext('2d').getImageData(720, 480, 1, 1).data[3] === 255)
     assert.ok(hasImage)
+    await fallback.goto(addr + '#lesson/19')
+    await fallback.waitForSelector('.rc-projection')
+    await fallback.locator('.rc-timeline input').press('End')
+    await fallback.waitForSelector('.rc-flags strong.yes')
     console.log('checked fallback', errors)
     assert.deepEqual(errors, [])
   } finally {
